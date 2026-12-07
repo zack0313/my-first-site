@@ -8,7 +8,7 @@
 }
 
 body {
-  background: #ffffff;
+  background: #f8f4ec; /* ごく薄いベージュ */
   color: #333333;
   /* 本文も游ゴシックに。Macにない場合は代わりのフォントを使う */
   font-family: "Yu Gothic", "YuGothic", "游ゴシック", "Hiragino Sans", sans-serif;
@@ -27,7 +27,7 @@ body {
 /* ===== 各ブロック ===== */
 .block {
   padding: 64px 0;
-  border-top: 1px solid #eeeeee;
+  border-top: 1px solid #e0d8c8; /* ベージュの上でも見える区切り線 */
 }
 
 .block:first-child {
