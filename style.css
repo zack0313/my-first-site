@@ -109,6 +109,13 @@ h3 {
   border-radius: 8px;
   overflow: hidden;           /* 画像の角もカードの角丸に合わせる */
   padding-bottom: 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;  /* 動きをなめらかにする（0.25秒） */
+}
+
+/* ホバーしたときに少し浮き上がる */
+.work-card:hover {
+  transform: translateY(-4px);                     /* 上に4px移動 */
+  box-shadow: 0 8px 20px rgba(43, 65, 112, 0.10);  /* 紺色ベースのうすい影 */
 }
 
 /* 仮の画像（横4：縦3の比率で表示） */
