@@ -1,0 +1,146 @@
+/* ===== 全体の基本設定 ===== */
+
+/* 余白の計算を分かりやすくする（paddingを含めた幅で考える） */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #ffffff;
+  color: #333333;
+  /* 本文も游ゴシックに。Macにない場合は代わりのフォントを使う */
+  font-family: "Yu Gothic", "YuGothic", "游ゴシック", "Hiragino Sans", sans-serif;
+  font-weight: 500;
+  line-height: 1.9;
+  letter-spacing: 0.04em;
+}
+
+/* ===== ページ全体の箱 ===== */
+.container {
+  max-width: 680px;     /* 横に広がりすぎないように最大幅を決める */
+  margin: 0 auto;       /* 左右中央に配置 */
+  padding: 120px 32px;  /* 上下・左右に余白をたっぷり */
+}
+
+/* ===== 各ブロック ===== */
+.block {
+  padding: 64px 0;
+  border-top: 1px solid #eeeeee;
+}
+
+.block:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+/* 英語の小さなラベル（Name / Message など） */
+.label {
+  font-size: 12px;
+  color: #999999;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+/* ===== 見出し（游ゴシック指定） ===== */
+h1,
+h2,
+h3 {
+  font-family: "Yu Gothic", "YuGothic", "游ゴシック", sans-serif;
+  font-weight: 700;
+  color: #111111;
+}
+
+.name {
+  font-size: 40px;
+  line-height: 1.4;
+}
+
+.role {
+  margin-top: 8px;
+  color: #777777;
+}
+
+h2 {
+  font-size: 22px;
+  margin-bottom: 24px;
+}
+
+h3 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+/* ===== 好きなデザイン ===== */
+.favorites {
+  list-style: none;     /* 箇条書きの「・」を消す */
+}
+
+.favorites li {
+  display: flex;        /* 番号と文章を横並びにする */
+  gap: 24px;
+  padding: 24px 0;
+}
+
+.number {
+  font-size: 14px;
+  color: #bbbbbb;
+  padding-top: 2px;
+}
+
+.favorites p {
+  color: #666666;
+  font-size: 15px;
+}
+
+/* ===== 連絡先 ===== */
+.contact {
+  list-style: none;
+}
+
+.contact li {
+  display: flex;
+  gap: 24px;
+  padding: 12px 0;
+}
+
+.contact span {
+  width: 48px;
+  color: #999999;
+  font-size: 14px;
+}
+
+.contact a {
+  color: #111111;
+  text-decoration: none;
+  border-bottom: 1px solid #cccccc;
+}
+
+.contact a:hover {
+  border-bottom-color: #111111;
+}
+
+/* ===== スマホ向けの調整（画面幅600px以下のとき） ===== */
+@media (max-width: 600px) {
+  .container {
+    padding: 72px 24px;
+  }
+
+  .block {
+    padding: 48px 0;
+  }
+
+  .name {
+    font-size: 30px;
+  }
+
+  h2 {
+    font-size: 19px;
+  }
+
+  .favorites li {
+    gap: 16px;
+  }
+}
