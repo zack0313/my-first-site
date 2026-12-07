@@ -154,7 +154,8 @@ h3 {
 }
 
 .contact span {
-  width: 48px;
+  width: 88px;       /* 「Instagram」が収まる幅 */
+  flex-shrink: 0;    /* 幅が縮まないように固定 */
   color: #999999;
   font-size: 14px;
 }
