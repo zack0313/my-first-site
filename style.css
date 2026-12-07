@@ -95,6 +95,53 @@ h3 {
   font-size: 15px;
 }
 
+/* ===== 制作実績 ===== */
+.works {
+  list-style: none;
+  display: grid;                          /* カードを格子状に並べる */
+  grid-template-columns: repeat(3, 1fr);  /* 同じ幅で3列 */
+  gap: 24px;
+}
+
+.work-card {
+  background: #ffffff;
+  border: 1px solid #e0d8c8;  /* 区切り線と同じベージュ */
+  border-radius: 8px;
+  overflow: hidden;           /* 画像の角もカードの角丸に合わせる */
+  padding-bottom: 20px;
+}
+
+/* 仮の画像（横4：縦3の比率で表示） */
+.work-image {
+  aspect-ratio: 4 / 3;
+  background: #ece5d8;
+  color: #b3a993;
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.work-card h3,
+.work-card p {
+  padding: 0 16px;
+}
+
+.work-card p {
+  color: #666666;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* スマホでは縦並び（1列）にする */
+@media (max-width: 600px) {
+  .works {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ===== 連絡先 ===== */
 .contact {
   list-style: none;
