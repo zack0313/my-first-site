@@ -17,6 +17,43 @@ body {
   letter-spacing: 0.04em;
 }
 
+/* メニューを押したとき、なめらかにスクロールする */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== ページ上部のメニュー ===== */
+.site-nav {
+  position: sticky;              /* スクロールしても画面の上に固定する */
+  top: 0;
+  z-index: 10;                   /* ほかの要素より手前に表示する */
+  background: #f8f4ec;           /* ページと同じベージュ（下の文字が透けないように） */
+  border-bottom: 1px solid #e0d8c8;
+}
+
+.site-nav ul {
+  list-style: none;
+  display: flex;                 /* メニューを横並びにする */
+  justify-content: center;       /* 中央寄せ */
+  gap: 32px;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 16px 32px;
+}
+
+.site-nav a {
+  color: #2b4170;                /* 見出しと同じ紺色 */
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;           /* 文字の途中で折り返さない */
+  border-bottom: 1px solid transparent;
+}
+
+.site-nav a:hover {
+  border-bottom-color: #2b4170;  /* ホバーで紺色の下線を出す */
+}
+
 /* ===== ページ全体の箱 ===== */
 .container {
   max-width: 680px;     /* 横に広がりすぎないように最大幅を決める */
@@ -28,6 +65,11 @@ body {
 .block {
   padding: 64px 0;
   border-top: 1px solid #e0d8c8; /* ベージュの上でも見える区切り線 */
+}
+
+/* メニューで飛んだとき、見出しがメニューの下に隠れないようにする */
+.block[id] {
+  scroll-margin-top: 64px;  /* メニューの高さぶん */
 }
 
 .block:first-child {
@@ -198,5 +240,15 @@ h3 {
 
   .favorites li {
     gap: 16px;
+  }
+
+  /* メニューは文字を小さくして横1列に収める */
+  .site-nav ul {
+    gap: 20px;
+    padding: 12px 24px;
+  }
+
+  .site-nav a {
+    font-size: 12px;
   }
 }
