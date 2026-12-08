@@ -9,6 +9,15 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- ページ上部のメニュー（スクロールしても上に固定） -->
+  <nav class="site-nav">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#works">Works</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
   <main class="container">
 
     <!-- ブロック1：名前 -->
@@ -19,7 +28,7 @@
     </section>
 
     <!-- ブロック2：ひとこと -->
-    <section class="block">
+    <section class="block" id="about">
       <p class="label">Message</p>
       <h2>ひとこと</h2>
       <p>使う人が迷わない、静かで心地よいデザインを目指しています。</p>
@@ -55,7 +64,7 @@
     </section>
 
     <!-- ブロック：制作実績 -->
-    <section class="block">
+    <section class="block" id="works">
       <p class="label">Works</p>
       <h2>制作実績</h2>
       <ul class="works">
@@ -79,7 +88,7 @@
     </section>
 
     <!-- ブロック4：連絡先 -->
-    <section class="block">
+    <section class="block" id="contact">
       <p class="label">Contact</p>
       <h2>連絡先</h2>
       <ul class="contact">
