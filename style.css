@@ -1,3 +1,45 @@
+/* ===== 色の変数（ライトモード） ===== */
+/* 色に名前をつけてまとめておき、下のCSSではこの名前で使う */
+:root {
+  --bg: #f8f4ec;               /* ページ背景・メニュー背景（ごく薄いベージュ） */
+  --card-bg: #ffffff;          /* カード背景 */
+  --card-bg-hover: #f2f2f2;    /* カード背景（ホバー時） */
+  --card-shadow: rgba(43, 65, 112, 0.10);  /* カードの影（ホバー時） */
+  --heading: #2b4170;          /* 見出し・メニューの文字（落ち着いた紺色） */
+  --text: #333333;             /* 本文 */
+  --text-sub: #666666;         /* 説明文 */
+  --text-role: #777777;        /* 肩書き */
+  --text-label: #999999;       /* 英字ラベル・連絡先の項目名 */
+  --text-number: #bbbbbb;      /* 番号（01〜03） */
+  --border: #e0d8c8;           /* 区切り線・カードのふち */
+  --image-bg: #ece5d8;         /* 仮の画像（背景） */
+  --image-text: #b3a993;       /* 仮の画像（文字） */
+  --link: #111111;             /* リンクの文字 */
+  --link-line: #cccccc;        /* リンクの下線 */
+  --link-line-hover: #111111;  /* リンクの下線（ホバー時） */
+}
+
+/* ===== 色の変数（ダークモード） ===== */
+/* 切り替えボタン（チェックボックス）にチェックが入ったら、変数の中身をダーク用に入れ替える */
+:root:has(#theme-toggle:checked) {
+  --bg: #1a2238;               /* 深い紺 */
+  --card-bg: #232d47;
+  --card-bg-hover: #2b3654;
+  --card-shadow: rgba(0, 0, 0, 0.30);
+  --heading: #c9d6f2;          /* 明るい青み */
+  --text: #e0e0e0;
+  --text-sub: #a8b0c0;
+  --text-role: #a0a8b8;
+  --text-label: #8a93a8;
+  --text-number: #6a7390;
+  --border: #33405e;
+  --image-bg: #2c3754;
+  --image-text: #7d88a6;
+  --link: #f2f2f2;
+  --link-line: #55607a;
+  --link-line-hover: #f2f2f2;
+}
+
 /* ===== 全体の基本設定 ===== */
 
 /* 余白の計算を分かりやすくする（paddingを含めた幅で考える） */
@@ -8,8 +50,8 @@
 }
 
 body {
-  background: #f8f4ec; /* ごく薄いベージュ */
-  color: #333333;
+  background: var(--bg);
+  color: var(--text);
   /* 本文も游ゴシックに。Macにない場合は代わりのフォントを使う */
   font-family: "Yu Gothic", "YuGothic", "游ゴシック", "Hiragino Sans", sans-serif;
   font-weight: 500;
@@ -27,8 +69,8 @@ html {
   position: sticky;              /* スクロールしても画面の上に固定する */
   top: 0;
   z-index: 10;                   /* ほかの要素より手前に表示する */
-  background: #f8f4ec;           /* ページと同じベージュ（下の文字が透けないように） */
-  border-bottom: 1px solid #e0d8c8;
+  background: var(--bg);         /* ページと同じ色（下の文字が透けないように） */
+  border-bottom: 1px solid var(--border);
 }
 
 .site-nav ul {
@@ -42,7 +84,7 @@ html {
 }
 
 .site-nav a {
-  color: #2b4170;                /* 見出しと同じ紺色 */
+  color: var(--heading);         /* 見出しと同じ色 */
   font-size: 14px;
   font-weight: 700;
   text-decoration: none;
@@ -51,7 +93,61 @@ html {
 }
 
 .site-nav a:hover {
-  border-bottom-color: #2b4170;  /* ホバーで紺色の下線を出す */
+  border-bottom-color: var(--heading);  /* ホバーで見出しと同じ色の下線を出す */
+}
+
+/* ===== ダークモードの切り替えボタン ===== */
+/* Contactとの間に細い縦線を入れる */
+.theme-item::before {
+  content: "";
+  display: inline-block;
+  width: 1px;
+  height: 1em;
+  margin-right: 32px;            /* メニュー同士の間隔と同じ */
+  background: var(--border);
+  vertical-align: middle;        /* 文字の高さの真ん中にそろえる */
+}
+
+/* チェックボックス本体は見えなくする（キーボード・読み上げでは使えるように display: none は使わない） */
+.theme-toggle {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+}
+
+/* 「Dark / Light」の文字ボタン（メニューのリンクと同じ見た目） */
+.theme-button {
+  color: var(--heading);
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;               /* マウスを乗せると指の形にする */
+  border-bottom: 1px solid transparent;
+}
+
+.theme-button:hover {
+  border-bottom-color: var(--heading);
+}
+
+/* キーボードで選んでいるときは、まわりに枠を出す */
+.theme-toggle:focus-visible + .theme-button {
+  outline: 2px solid var(--heading);
+  outline-offset: 4px;
+}
+
+/* ライトのときは「Dark」、ダークのときは「Light」を表示する */
+.to-light {
+  display: none;
+}
+
+.theme-toggle:checked + .theme-button .to-dark {
+  display: none;
+}
+
+.theme-toggle:checked + .theme-button .to-light {
+  display: inline;
 }
 
 /* ===== ページ全体の箱 ===== */
@@ -64,7 +160,7 @@ html {
 /* ===== 各ブロック ===== */
 .block {
   padding: 64px 0;
-  border-top: 1px solid #e0d8c8; /* ベージュの上でも見える区切り線 */
+  border-top: 1px solid var(--border); /* 背景の上でも見える区切り線 */
 }
 
 /* メニューで飛んだとき、見出しがメニューの下に隠れないようにする */
@@ -80,7 +176,7 @@ html {
 /* 英語の小さなラベル（Name / Message など） */
 .label {
   font-size: 12px;
-  color: #999999;
+  color: var(--text-label);
   letter-spacing: 0.2em;
   text-transform: uppercase;
   margin-bottom: 16px;
@@ -92,7 +188,7 @@ h2,
 h3 {
   font-family: "Yu Gothic", "YuGothic", "游ゴシック", sans-serif;
   font-weight: 700;
-  color: #2b4170; /* 落ち着いた紺色 */
+  color: var(--heading);
 }
 
 .name {
@@ -102,7 +198,7 @@ h3 {
 
 .role {
   margin-top: 8px;
-  color: #777777;
+  color: var(--text-role);
 }
 
 h2 {
@@ -128,12 +224,12 @@ h3 {
 
 .number {
   font-size: 14px;
-  color: #bbbbbb;
+  color: var(--text-number);
   padding-top: 2px;
 }
 
 .favorites p {
-  color: #666666;
+  color: var(--text-sub);
   font-size: 15px;
 }
 
@@ -146,8 +242,8 @@ h3 {
 }
 
 .work-card {
-  background: #ffffff;
-  border: 1px solid #e0d8c8;  /* 区切り線と同じベージュ */
+  background: var(--card-bg);
+  border: 1px solid var(--border);  /* 区切り線と同じ色 */
   border-radius: 8px;
   overflow: hidden;           /* 画像の角もカードの角丸に合わせる */
   padding-bottom: 20px;
@@ -156,16 +252,16 @@ h3 {
 
 /* ホバーしたときに少し浮き上がる */
 .work-card:hover {
-  background: #f2f2f2;                             /* 背景を薄いグレーにする */
+  background: var(--card-bg-hover);                /* 背景を少し変える（ライトは薄いグレー） */
   transform: translateY(-4px);                     /* 上に4px移動 */
-  box-shadow: 0 8px 20px rgba(43, 65, 112, 0.10);  /* 紺色ベースのうすい影 */
+  box-shadow: 0 8px 20px var(--card-shadow);       /* うすい影 */
 }
 
 /* 仮の画像（横4：縦3の比率で表示） */
 .work-image {
   aspect-ratio: 4 / 3;
-  background: #ece5d8;
-  color: #b3a993;
+  background: var(--image-bg);
+  color: var(--image-text);
   font-size: 12px;
   letter-spacing: 0.2em;
   display: flex;
@@ -180,7 +276,7 @@ h3 {
 }
 
 .work-card p {
-  color: #666666;
+  color: var(--text-sub);
   font-size: 13px;
   line-height: 1.7;
 }
@@ -206,18 +302,18 @@ h3 {
 .contact span {
   width: 88px;       /* 「Instagram」が収まる幅 */
   flex-shrink: 0;    /* 幅が縮まないように固定 */
-  color: #999999;
+  color: var(--text-label);
   font-size: 14px;
 }
 
 .contact a {
-  color: #111111;
+  color: var(--link);
   text-decoration: none;
-  border-bottom: 1px solid #cccccc;
+  border-bottom: 1px solid var(--link-line);
 }
 
 .contact a:hover {
-  border-bottom-color: #111111;
+  border-bottom-color: var(--link-line-hover);
 }
 
 /* ===== スマホ向けの調整（画面幅600px以下のとき） ===== */
@@ -248,7 +344,12 @@ h3 {
     padding: 12px 24px;
   }
 
-  .site-nav a {
+  .site-nav a,
+  .theme-button {
     font-size: 12px;
+  }
+
+  .theme-item::before {
+    margin-right: 20px;
   }
 }
