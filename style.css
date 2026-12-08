@@ -282,6 +282,25 @@ h3 {
   font-size: 15px;
 }
 
+/* ===== 制作スキル ===== */
+.skills {
+  list-style: none;
+  display: flex;                 /* タグを横に並べる */
+  flex-wrap: wrap;               /* 入りきらないときは次の行へ折り返す */
+  gap: 12px;
+}
+
+/* 1つ1つのスキルを、角丸の小さな箱（タグ）にする */
+.skills li {
+  background: var(--card-bg);    /* カードと同じ背景 */
+  border: 1px solid var(--border);  /* カードと同じふち */
+  border-radius: 999px;          /* 両端を丸くする */
+  padding: 6px 16px;
+  font-size: 14px;
+  color: var(--text);
+  white-space: nowrap;           /* タグの途中で折り返さない */
+}
+
 /* ===== 制作実績 ===== */
 .works {
   list-style: none;
