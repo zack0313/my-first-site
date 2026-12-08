@@ -131,6 +131,19 @@ html {
   border-bottom-color: var(--heading);
 }
 
+/* 月・太陽のアイコン（線で描き、色は文字と同じにする） */
+.theme-icon {
+  width: 1.1em;
+  height: 1.1em;
+  margin-right: 6px;             /* アイコンと文字のすき間 */
+  vertical-align: -0.2em;        /* 文字の高さに合わせて少し下げる */
+  fill: none;
+  stroke: currentColor;          /* 文字と同じ色の線 */
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 /* キーボードで選んでいるときは、まわりに枠を出す */
 .theme-toggle:focus-visible + .theme-button {
   outline: 2px solid var(--heading);
