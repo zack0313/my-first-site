@@ -59,6 +59,27 @@ body {
   letter-spacing: 0.04em;
 }
 
+/* ライト⇔ダークを切り替えたとき、色をふわっと変える（0.4秒） */
+*,
+*::before {
+  transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+}
+
+/* 下線がホバーで出る部分は、ホバーの反応を今まで通りすぐにするため、文字色だけをふわっと変える */
+.site-nav a,
+.theme-button,
+.contact a {
+  transition: color 0.4s ease;
+}
+
+/* 「動きを減らす」設定にしている人には、ふわっとさせない */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before {
+    transition: none !important;
+  }
+}
+
 /* メニューを押したとき、なめらかにスクロールする */
 html {
   scroll-behavior: smooth;
@@ -260,7 +281,7 @@ h3 {
   border-radius: 8px;
   overflow: hidden;           /* 画像の角もカードの角丸に合わせる */
   padding-bottom: 20px;
-  transition: transform 0.4s ease, box-shadow 0.4s ease, background-color 0.4s ease;  /* 動きをなめらかにする（0.4秒） */
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background-color 0.4s ease, border-color 0.4s ease;  /* 動きをなめらかにする（0.4秒） */
 }
 
 /* ホバーしたときに少し浮き上がる */
