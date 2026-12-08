@@ -68,6 +68,7 @@ body {
 /* 下線がホバーで出る部分は、ホバーの反応を今まで通りすぐにするため、文字色だけをふわっと変える */
 .site-nav a,
 .theme-button,
+.theme-text,
 .contact a {
   transition: color 0.4s ease;
 }
@@ -145,10 +146,23 @@ html {
   font-weight: 700;
   white-space: nowrap;
   cursor: pointer;               /* マウスを乗せると指の形にする */
+  /* 「Dark」と「Light」を同じ場所に重ねて置き、長いほう（Light）の幅でボタンの幅を固定する。
+     こうすると、切り替えてもボタンの幅が変わらず、メニュー全体が左右に動かない */
+  display: inline-grid;
+}
+
+.to-dark,
+.to-light {
+  grid-area: 1 / 1;              /* 2つの文字を同じマス（1行目・1列目）に重ねる */
+}
+
+/* 下線は文字のすぐ下に出す（メニューのリンクと同じ位置） */
+.theme-text {
   border-bottom: 1px solid transparent;
 }
 
-.theme-button:hover {
+/* ホバーの下線は、見えているほうの文字の下にだけ出す */
+.theme-button:hover .theme-text {
   border-bottom-color: var(--heading);
 }
 
@@ -171,17 +185,18 @@ html {
   outline-offset: 4px;
 }
 
-/* ライトのときは「Dark」、ダークのときは「Light」を表示する */
+/* ライトのときは「Dark」、ダークのときは「Light」を表示する
+   （display: none だと幅がなくなってしまうので、visibility で見えなくするだけにして、場所は残す） */
 .to-light {
-  display: none;
+  visibility: hidden;
 }
 
 .theme-toggle:checked + .theme-button .to-dark {
-  display: none;
+  visibility: hidden;
 }
 
 .theme-toggle:checked + .theme-button .to-light {
-  display: inline;
+  visibility: visible;
 }
 
 /* ===== ページ全体の箱 ===== */
