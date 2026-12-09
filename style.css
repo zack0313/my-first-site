@@ -9,14 +9,13 @@
   --text: #333333;             /* 本文 */
   --text-sub: #666666;         /* 説明文 */
   --text-role: #777777;        /* 肩書き */
-  --text-label: #999999;       /* 英字ラベル・連絡先の項目名 */
-  --text-number: #bbbbbb;      /* 番号（01〜03） */
+  --text-label: #999999;       /* 連絡先の項目名 */
+  --accent: #8a6a0e;           /* アクセント色（マスタード）。英字ラベル・番号・リンクのホバー・スキルタグ */
   --border: #e0d8c8;           /* 区切り線・カードのふち */
   --image-bg: #ece5d8;         /* 仮の画像（背景） */
   --image-text: #b3a993;       /* 仮の画像（文字） */
   --link: #111111;             /* リンクの文字 */
   --link-line: #cccccc;        /* リンクの下線 */
-  --link-line-hover: #111111;  /* リンクの下線（ホバー時） */
 }
 
 /* ===== 色の変数（ダークモード） ===== */
@@ -31,13 +30,12 @@
   --text-sub: #a8b0c0;
   --text-role: #a0a8b8;
   --text-label: #8a93a8;
-  --text-number: #6a7390;
+  --accent: #e0b84a;           /* 明るめのマスタード（紺の背景でも読みやすく） */
   --border: #33405e;
   --image-bg: #2c3754;
   --image-text: #7d88a6;
   --link: #f2f2f2;
   --link-line: #55607a;
-  --link-line-hover: #f2f2f2;
 }
 
 /* ===== 全体の基本設定 ===== */
@@ -225,7 +223,7 @@ html {
 /* 英語の小さなラベル（Name / Message など） */
 .label {
   font-size: 12px;
-  color: var(--text-label);
+  color: var(--accent);          /* アクセント色（マスタード） */
   letter-spacing: 0.2em;
   text-transform: uppercase;
   margin-bottom: 16px;
@@ -271,10 +269,14 @@ h3 {
   padding: 24px 0;
 }
 
+/* 番号を大きくして、ページにリズムをつける */
 .number {
-  font-size: 14px;
-  color: var(--text-number);
-  padding-top: 2px;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;                /* 大きな数字の上下に余計なすき間を作らない */
+  color: var(--accent);          /* アクセント色（マスタード） */
+  padding-top: 2px;              /* 小見出しの頭と高さをそろえる */
+  flex-shrink: 0;                /* 番号の幅が縮まないように固定 */
 }
 
 .favorites p {
@@ -293,11 +295,11 @@ h3 {
 /* 1つ1つのスキルを、角丸の小さな箱（タグ）にする */
 .skills li {
   background: var(--card-bg);    /* カードと同じ背景 */
-  border: 1px solid var(--border);  /* カードと同じふち */
+  border: 1px solid var(--accent);  /* ふちはアクセント色（マスタード） */
   border-radius: 999px;          /* 両端を丸くする */
   padding: 6px 16px;
   font-size: 14px;
-  color: var(--text);
+  color: var(--accent);          /* 文字もアクセント色 */
   white-space: nowrap;           /* タグの途中で折り返さない */
 }
 
@@ -381,7 +383,7 @@ h3 {
 }
 
 .contact a:hover {
-  border-bottom-color: var(--link-line-hover);
+  border-bottom-color: var(--accent);  /* ホバーで下線をアクセント色（マスタード）にする */
 }
 
 /* ===== スマホ向けの調整（画面幅600px以下のとき） ===== */
