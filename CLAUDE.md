@@ -14,6 +14,8 @@
 | `style.css` | ページの見た目（色・フォント・余白・レイアウト） |
 | `CLAUDE.md` | このファイル。Claudeが作業前に読むルール |
 | `.gitattributes` | Gitの改行コードの扱いの設定（触らない） |
+| `wrangler.jsonc` | Cloudflareで確認用URL（PRごとのプレビュー）を作るための設定（触らない） |
+| `.assetsignore` | Cloudflareで公開しないファイルのリスト（触らない） |
 
 - HTMLとCSSだけで作る。JavaScriptやフレームワーク、外部ライブラリは使わない
 - 見た目はすべて `style.css` に書く（HTMLに `style=""` を直接書かない）
