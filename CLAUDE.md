@@ -25,6 +25,7 @@
 3. Favorites（好きなデザイン3つ）
 4. Works（制作実績カード3枚。画像は仮の箱 `.work-image`）
 5. Contact（連絡先）
+6. Footer（コピーライト `© 2026 山田 花子`。`<main>` の外の `<footer class="site-footer">`）
 
 各ブロックは `<section class="block">` で、中に英字ラベル `.label` → 見出し `h2` → 内容 の順で並べる。
 名前・文章・連絡先はすべて仮の内容。

@@ -386,10 +386,30 @@ h3 {
   border-bottom-color: var(--accent);  /* ホバーで下線をアクセント色（マスタード）にする */
 }
 
+/* ===== フッター（コピーライト） ===== */
+/* 幅と左右の余白はページ全体の箱（.container）と同じにして、区切り線の長さをブロックの線とそろえる */
+.site-footer {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 32px 48px;
+}
+
+.site-footer p {
+  border-top: 1px solid var(--border);  /* 上の区切り線（ブロックの線と同じ色） */
+  padding-top: 24px;
+  font-size: 12px;                      /* 小さめの文字 */
+  color: var(--text-sub);               /* 説明文と同じ色（ライト・ダーク両方で読める） */
+  text-align: center;
+}
+
 /* ===== スマホ向けの調整（画面幅600px以下のとき） ===== */
 @media (max-width: 600px) {
   .container {
     padding: 72px 24px;
+  }
+
+  .site-footer {
+    padding: 0 24px 32px;
   }
 
   .block {
