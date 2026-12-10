@@ -23,7 +23,7 @@
 :root:has(#theme-toggle:checked) {
   --bg: #1a2238;               /* 深い紺 */
   --card-bg: #232d47;
-  --card-bg-hover: #2b3654;
+  --card-bg-hover: #060e26;
   --card-shadow: rgba(0, 0, 0, 0.30);
   --heading: #c9d6f2;          /* 明るい青み */
   --text: #e0e0e0;
@@ -322,7 +322,7 @@ h3 {
 
 /* ホバーしたときに少し浮き上がる */
 .work-card:hover {
-  background: var(--card-bg-hover);                /* 背景を少し変える（ライトは薄いグレー） */
+  background: var(--card-bg-hover);                /* 背景を少し変える（ライトは黄色） */
   transform: translateY(-4px);                     /* 上に4px移動 */
   box-shadow: 0 8px 20px var(--card-shadow);       /* うすい影 */
 }
