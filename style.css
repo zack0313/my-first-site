@@ -3,7 +3,7 @@
 :root {
   --bg: #f8f4ec;               /* ページ背景・メニュー背景（ごく薄いベージュ） */
   --card-bg: #ffffff;          /* カード背景 */
-  --card-bg-hover: #cfbda8;    /* カード背景（ホバー時） */
+  --card-bg-hover: #f6f1ea;    /* カード背景（ホバー時） */
   --card-shadow: rgba(43, 65, 112, 0.10);  /* カードの影（ホバー時） */
   --heading: #2b4170;          /* 見出し・メニューの文字（落ち着いた紺色） */
   --text: #333333;             /* 本文 */
@@ -322,7 +322,7 @@ h3 {
 
 /* ホバーしたときに少し浮き上がる */
 .work-card:hover {
-  background: var(--card-bg-hover);                /* 背景を少し変える（ライトは黄色） */
+  background: var(--card-bg-hover);                /* 背景を少し変える（ライトは薄い茶色） */
   transform: translateY(-4px);                     /* 上に4px移動 */
   box-shadow: 0 8px 20px var(--card-shadow);       /* うすい影 */
 }
