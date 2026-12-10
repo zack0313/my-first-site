@@ -22,6 +22,16 @@
     </ul>
   </nav>
 
+  <!-- 選んだモードを覚えておく（ページの中身より先に動かして、読み込み時のチラつきを防ぐ） -->
+  <script>
+    // ダークモードのチェックボックスを取り出す
+    const themeToggle = document.getElementById('theme-toggle');
+    // 前回「dark」と保存されていたら、チェックを入れておく
+    themeToggle.checked = localStorage.getItem('theme') === 'dark';
+    // ボタンが押されたら、今のモード（dark / light）をブラウザに保存する
+    themeToggle.addEventListener('change', () => localStorage.setItem('theme', themeToggle.checked ? 'dark' : 'light'));
+  </script>
+
   <main class="container">
 
     <!-- ブロック1：名前 -->
