@@ -104,8 +104,8 @@
 | 用語 | 正解した回数（続けて） |
 |---|---|
 | localStorage | 1 |
-| Next.js / React | 0 |
-| Go | 0 |
+| Next.js / React | 1 |
+| Go | 1 |
 
 ## 用語メモ
 
