@@ -402,6 +402,39 @@ h3 {
   text-align: center;
 }
 
+/* ===== トップへ戻るボタン ===== */
+/* 画面の右下に浮かせて固定する（スクロールしても同じ位置に出る） */
+#toTop {
+  position: fixed;
+  right: 32px;
+  bottom: 32px;
+  z-index: 10;                                /* ほかの要素より手前に出す */
+  padding: 10px 20px;
+  font: inherit;                              /* ボタンは文字の設定を受け継がないので、ページと同じフォントにする */
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--heading);                      /* 見出しと同じ紺（ダークでは明るい青み） */
+  background: var(--card-bg);                 /* カードと同じ背景 */
+  border: 1px solid var(--border);            /* カードと同じふち */
+  border-radius: 999px;                       /* 両端を丸くする */
+  box-shadow: 0 4px 12px var(--card-shadow);  /* うすい影で、浮いているように見せる */
+  cursor: pointer;                            /* マウスを乗せたら指の形にする */
+  transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease, transform 0.4s ease;
+}
+
+/* マウスを乗せたら、カードと同じように少し浮かせる */
+#toTop:hover {
+  background: var(--card-bg-hover);
+  transform: translateY(-2px);
+}
+
+/* キーボードで選んだときに、どこにいるか分かるように枠を出す */
+#toTop:focus-visible {
+  outline: 2px solid var(--heading);
+  outline-offset: 2px;
+}
+
 /* ===== スマホ向けの調整（画面幅600px以下のとき） ===== */
 @media (max-width: 600px) {
   .container {
@@ -410,6 +443,14 @@ h3 {
 
   .site-footer {
     padding: 0 24px 32px;
+  }
+
+  /* トップへ戻るボタンは、画面の端に少し寄せて小さめにする */
+  #toTop {
+    right: 16px;
+    bottom: 16px;
+    padding: 8px 16px;
+    font-size: 12px;
   }
 
   .block {
