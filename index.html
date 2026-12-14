@@ -131,6 +131,13 @@
 
   </main>
 
+  <button type="submit" id="toTop">上に！</button>
+  <script>
+    const tTop = document.getElementById('toTop');
+    tTop.addEventListener('click', () =>window.scrollTo({top: 0, behavior: "smooth"}));
+
+  </script>
+
   <!-- フッター（コピーライト） -->
   <footer class="site-footer">
     <p>© 2026 Yamada Hanako</p>
