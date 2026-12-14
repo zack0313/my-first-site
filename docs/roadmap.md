@@ -159,6 +159,7 @@
 | メソッド | オブジェクトの中に入っている関数。`.` でつないで呼ぶ（`console.log`、`document.getElementById`） |
 | `〇〇.△△( )` の読み方 | `.` の左がオブジェクト（または入った変数）、右の `( )` 付きがメソッド。例：`window`（オブジェクト）の `scrollTo`（メソッド） |
 | window | ブラウザの画面（窓）そのもののオブジェクト。スクロールなど画面の動きを担当。部品を探すのは document |
+| Web API | ブラウザが用意しているオブジェクトとメソッドのまとめ（document、window、localStorage、addEventListener など）。ブラウザの中だけで使える。const や if は言語の文法で、Web API ではない |
 | 作る側 / 呼ぶ側 | `function 名前(枠の名前)` で関数を作る / `名前(渡す中身)` で実行する。前に function があるかで見分ける |
 | 仮引数 / 実引数 | 作る側の枠の名前（`nun`）/ 呼ぶ側で渡す中身（`5`、`'theme-toggle'`）。普段はまとめて「引数」 |
 | localStorage.getItem / setItem | ブラウザのメモ帳から名札のメモを読む / 名札のところにメモを書く |
