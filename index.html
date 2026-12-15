@@ -130,10 +130,12 @@
     </section>
 
   </main>
-
+<!-- ページTopに戻るボタン-->
   <button type="submit" id="toTop">上に！</button>
   <script>
+    // toTop IDを探して、tTop変数に代入
     const tTop = document.getElementById('toTop');
+    // tTop変数がクリックされたとき、ページのトップまでスムーズに上がる
     tTop.addEventListener('click', () =>window.scrollTo({top: 0, behavior: "smooth"}));
 
   </script>
