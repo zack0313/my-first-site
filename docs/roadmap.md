@@ -190,3 +190,4 @@
 | コンポーネント（React） | 作って何度も使える画面の部品。Figmaのコンポーネントと同じ考え方（例：`FavoriteItem`） |
 | JSX | JavaScriptの中に書く、HTMLそっくりの書き方。`class` ではなく `className` と書く |
 | `layout.js` / `page.js` | Next.jsで、すべてのページを包む外枠 / ページ本体。`app/page.js` がトップページになる |
+| `.map( )` | 配列の1つずつに同じことをして、新しい配列を作るメソッド。Reactでは、データの数だけ部品を並べるのに使う |
