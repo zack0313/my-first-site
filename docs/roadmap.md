@@ -78,7 +78,7 @@
 ### 5〜6週目：作らせて、読む
 
 - [x] Claudeに小さなNext.js＋Tailwindのページ（自己紹介ページの1ブロック分）を作らせる → 練習用リポジトリ `next-practice` に Favorites ブロックを作成（next-practice#1）
-- [ ] フォルダ構成を読み、今のサイト（HTML＋CSS）と何が違うかを自分の言葉で説明する
+- [x] フォルダ構成を読み、今のサイト（HTML＋CSS）と何が違うかを自分の言葉で説明する → 「HTMLとCSSの2つだったのが、layout・page・部品のように役割ごとに .js ファイルを分けている」「Reactはコンポーネントの組み合わせ」
 
 ### 7〜8週目：コンポーネントを読む
 
@@ -187,3 +187,6 @@
 | `.gitignore` | GitHubに上げないファイルを書いておく「無視リスト」 |
 | ビルド | 書いたコードを、公開用に組み立てる作業 |
 | デフォルトブランチ | リポジトリの「メイン」扱いのブランチ。PRの行き先の初期値。Settings → General で切りかえる |
+| コンポーネント（React） | 作って何度も使える画面の部品。Figmaのコンポーネントと同じ考え方（例：`FavoriteItem`） |
+| JSX | JavaScriptの中に書く、HTMLそっくりの書き方。`class` ではなく `className` と書く |
+| `layout.js` / `page.js` | Next.jsで、すべてのページを包む外枠 / ページ本体。`app/page.js` がトップページになる |
