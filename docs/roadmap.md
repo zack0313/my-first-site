@@ -90,7 +90,7 @@
 ### 9〜10週目：Tailwindで直す
 
 - [x] Tailwindのクラス（例：`p-6`、`rounded-xl`）を1か所自分で書き換えて、見た目の変化を確認する → Chromatic の練習で、GitHub上で `text-[22px]` を `text-[28px]` に書きかえ、Diff で変化を確認（next-practice#4）
-- [ ] 「デザインの指摘を1つ受けて直す」想定で、Claudeが出したお題（色・余白・文言）をPRにする
+- [x] 「デザインの指摘を1つ受けて直す」想定で、Claudeが出したお題（色・余白・文言）をPRにする → お題「小見出しと説明文の間を4px→8pxに」。GitHub上でブランチを切って `mb-1` を `mb-2` に直し、PR→Chromatic で Accept→マージ（next-practice#5）
 
 ### 11〜12週目：ひとりで1本回す
 
@@ -203,3 +203,4 @@
 | Diff（差分） | 前と後で変わったところ。Chromatic では緑色に光る |
 | GitHub Actions | プッシュや PR をきっかけに、GitHub が自動で作業してくれる仕組み（`.github/workflows/` に設定を書く） |
 | Secret | GitHub に安全に保存する秘密の値（トークンなど）。コードやチャットには書かない |
+| `mb-1` / Tailwind の数字 | margin-bottom（下の外側の余白）。Tailwind の数字は「1 = 4px」（`mb-2` は 8px、`p-6` は 24px） |
