@@ -204,3 +204,4 @@
 | GitHub Actions | プッシュや PR をきっかけに、GitHub が自動で作業してくれる仕組み（`.github/workflows/` に設定を書く） |
 | Secret | GitHub に安全に保存する秘密の値（トークンなど）。コードやチャットには書かない |
 | `mb-1` / Tailwind の数字 | margin-bottom（下の外側の余白）。Tailwind の数字は「1 = 4px」（`mb-2` は 8px、`p-6` は 24px） |
+| テンプレート文字列（`` ` `` と `${ }`） | バッククォート `` ` `` で囲んだ文字列。中に `${ }` を書くと、計算した結果を文字に差しこめる。例：`` `mb-2 ${isLarge ? "text-[22px]" : "text-[17px]"}` `` → `"mb-2 text-[17px]"` |
