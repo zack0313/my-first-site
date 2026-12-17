@@ -77,8 +77,8 @@
 
 ### 5〜6週目：作らせて、読む
 
-- [x] Claudeに小さなNext.js＋Tailwindのページ（自己紹介ページの1ブロック分）を作らせる → 練習用リポジトリ `next-practice` に Favorites ブロックを作成（next-practice#1）
-- [x] フォルダ構成を読み、今のサイト（HTML＋CSS）と何が違うかを自分の言葉で説明する → 「HTMLとCSSの2つだったのが、layout・page・部品のように役割ごとに .js ファイルを分けている」「Reactはコンポーネントの組み合わせ」
+- [x] Claudeに小さなNext.js＋Tailwindのページ（自己紹介ページの1ブロック分）を作らせる → 練習用リポジトリ `next-practice` に Favorites ブロックを作成（next-practice#1）（#29）
+- [x] フォルダ構成を読み、今のサイト（HTML＋CSS）と何が違うかを自分の言葉で説明する → 「HTMLとCSSの2つだったのが、layout・page・部品のように役割ごとに .js ファイルを分けている」「Reactはコンポーネントの組み合わせ」（#29）
 
 ### 7〜8週目：コンポーネントを読む
 
