@@ -82,9 +82,10 @@
 
 ### 7〜8週目：コンポーネントを読む
 
-- [x] Reactの「コンポーネント」を1つ読み、Figmaのコンポーネント・バリアントと対応させて説明する → FavoriteItem を読み、「props はバリアント（プロパティ）」「大小のバリアントは、props で使うクラスを切りかえる」と説明
-- [x] コンポーネントに渡す値（props。Figmaのバリアントのプロパティのようなもの）を1つ変えて、見た目の変化を確認する → next-practice で `size` を "small" から "large" にGitHub上で書きかえ、番号と小見出しが大きくなるのを確認（next-practice#2）
-- [x] （追加）Storybook を入れて、FavoriteItem の大小を Story（見本）として並べて見る → 本体は1つ、page.js と .stories.js がそれぞれ本体を使う、と理解（next-practice#3）
+- [x] Reactの「コンポーネント」を1つ読み、Figmaのコンポーネント・バリアントと対応させて説明する → FavoriteItem を読み、「props はバリアント（プロパティ）」「大小のバリアントは、props で使うクラスを切りかえる」と説明（#30）
+- [x] コンポーネントに渡す値（props。Figmaのバリアントのプロパティのようなもの）を1つ変えて、見た目の変化を確認する → next-practice で `size` を "small" から "large" にGitHub上で書きかえ、番号と小見出しが大きくなるのを確認（next-practice#2）（#30）
+- [x] （追加）Storybook を入れて、FavoriteItem の大小を Story（見本）として並べて見る → 本体は1つ、page.js と .stories.js がそれぞれ本体を使う、と理解（next-practice#3）（#30）
+- [x] （追加）Chromatic で Storybook を公開し、UI Review を体験する → GitHub Actions で自動公開。小見出しを 22px→28px→22px と変え、前後の比較（Diff）を見て Accept した
 
 ### 9〜10週目：Tailwindで直す
 
@@ -195,3 +196,9 @@
 | Tailwind の `[ ]` | 用意されていない値を直接書く書き方。`text-[22px]`。JavaScriptの配列とは別物 |
 | Storybook | コンポーネントをバリアントごとに並べて確認できる見本帳。プロジェクトに入れる道具で、Webサイトとして公開もできる |
 | Story / args | Storybook の見本1つ分（Figmaのバリアント1つ分）/ その見本に入れる props の値 |
+| Chromatic | Storybook を公開して、見た目の変化を自動で見つけてくれるWebサービス |
+| UI Review / Accept / Deny | 見た目の変化を確認すること / 意図どおりなので承認 / 意図しない崩れなので却下。デザイナーがよく担当する |
+| ベースライン | 比べる基準になる「承認済みの見た目」。最初の1回は比べる相手がないので、Accept して基準にする |
+| Diff（差分） | 前と後で変わったところ。Chromatic では緑色に光る |
+| GitHub Actions | プッシュや PR をきっかけに、GitHub が自動で作業してくれる仕組み（`.github/workflows/` に設定を書く） |
+| Secret | GitHub に安全に保存する秘密の値（トークンなど）。コードやチャットには書かない |
