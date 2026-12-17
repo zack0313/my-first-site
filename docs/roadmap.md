@@ -84,7 +84,7 @@
 
 - [x] Reactの「コンポーネント」を1つ読み、Figmaのコンポーネント・バリアントと対応させて説明する → FavoriteItem を読み、「props はバリアント（プロパティ）」「大小のバリアントは、props で使うクラスを切りかえる」と説明
 - [x] コンポーネントに渡す値（props。Figmaのバリアントのプロパティのようなもの）を1つ変えて、見た目の変化を確認する → next-practice で `size` を "small" から "large" にGitHub上で書きかえ、番号と小見出しが大きくなるのを確認（next-practice#2）
-- [x] （追加）Storybook を入れて、FavoriteItem の大小を Story（見本）として並べて見る → 本体は1つ、page.js と .stories.js がそれぞれ本体を使う、と理解
+- [x] （追加）Storybook を入れて、FavoriteItem の大小を Story（見本）として並べて見る → 本体は1つ、page.js と .stories.js がそれぞれ本体を使う、と理解（next-practice#3）
 
 ### 9〜10週目：Tailwindで直す
 
