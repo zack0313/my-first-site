@@ -85,11 +85,11 @@
 - [x] Reactの「コンポーネント」を1つ読み、Figmaのコンポーネント・バリアントと対応させて説明する → FavoriteItem を読み、「props はバリアント（プロパティ）」「大小のバリアントは、props で使うクラスを切りかえる」と説明（#30）
 - [x] コンポーネントに渡す値（props。Figmaのバリアントのプロパティのようなもの）を1つ変えて、見た目の変化を確認する → next-practice で `size` を "small" から "large" にGitHub上で書きかえ、番号と小見出しが大きくなるのを確認（next-practice#2）（#30）
 - [x] （追加）Storybook を入れて、FavoriteItem の大小を Story（見本）として並べて見る → 本体は1つ、page.js と .stories.js がそれぞれ本体を使う、と理解（next-practice#3）（#30）
-- [x] （追加）Chromatic で Storybook を公開し、UI Review を体験する → GitHub Actions で自動公開。小見出しを 22px→28px→22px と変え、前後の比較（Diff）を見て Accept した
+- [x] （追加）Chromatic で Storybook を公開し、UI Review を体験する → GitHub Actions で自動公開。小見出しを 22px→28px→22px と変え、前後の比較（Diff）を見て Accept した（next-practice#4）（#31）
 
 ### 9〜10週目：Tailwindで直す
 
-- [ ] Tailwindのクラス（例：`p-6`、`rounded-xl`）を1か所自分で書き換えて、見た目の変化を確認する
+- [x] Tailwindのクラス（例：`p-6`、`rounded-xl`）を1か所自分で書き換えて、見た目の変化を確認する → Chromatic の練習で、GitHub上で `text-[22px]` を `text-[28px]` に書きかえ、Diff で変化を確認（next-practice#4）
 - [ ] 「デザインの指摘を1つ受けて直す」想定で、Claudeが出したお題（色・余白・文言）をPRにする
 
 ### 11〜12週目：ひとりで1本回す
