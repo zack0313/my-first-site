@@ -85,12 +85,12 @@
 - [x] Reactの「コンポーネント」を1つ読み、Figmaのコンポーネント・バリアントと対応させて説明する → FavoriteItem を読み、「props はバリアント（プロパティ）」「大小のバリアントは、props で使うクラスを切りかえる」と説明（#30）
 - [x] コンポーネントに渡す値（props。Figmaのバリアントのプロパティのようなもの）を1つ変えて、見た目の変化を確認する → next-practice で `size` を "small" から "large" にGitHub上で書きかえ、番号と小見出しが大きくなるのを確認（next-practice#2）（#30）
 - [x] （追加）Storybook を入れて、FavoriteItem の大小を Story（見本）として並べて見る → 本体は1つ、page.js と .stories.js がそれぞれ本体を使う、と理解（next-practice#3）（#30）
-- [x] （追加）Chromatic で Storybook を公開し、UI Review を体験する → GitHub Actions で自動公開。小見出しを 22px→28px→22px と変え、前後の比較（Diff）を見て Accept した
+- [x] （追加）Chromatic で Storybook を公開し、UI Review を体験する → GitHub Actions で自動公開。小見出しを 22px→28px→22px と変え、前後の比較（Diff）を見て Accept した（next-practice#4）（#31）
 
 ### 9〜10週目：Tailwindで直す
 
-- [ ] Tailwindのクラス（例：`p-6`、`rounded-xl`）を1か所自分で書き換えて、見た目の変化を確認する
-- [ ] 「デザインの指摘を1つ受けて直す」想定で、Claudeが出したお題（色・余白・文言）をPRにする
+- [x] Tailwindのクラス（例：`p-6`、`rounded-xl`）を1か所自分で書き換えて、見た目の変化を確認する → Chromatic の練習で、GitHub上で `text-[22px]` を `text-[28px]` に書きかえ、Diff で変化を確認（next-practice#4）
+- [x] 「デザインの指摘を1つ受けて直す」想定で、Claudeが出したお題（色・余白・文言）をPRにする → お題「小見出しと説明文の間を4px→8pxに」。GitHub上でブランチを切って `mb-1` を `mb-2` に直し、PR→Chromatic で Accept→マージ（next-practice#5）
 
 ### 11〜12週目：ひとりで1本回す
 
@@ -108,6 +108,9 @@
 
 | 用語 | 正解した回数（続けて） |
 |---|---|
+| ベースライン（ただの「前」ではなく、Accept した「承認済みの見た目」） | 0 |
+| テンプレート文字列（`` ` `` で囲み、`${ }` に計算結果を差しこむ） | 0 |
+| Tailwind のクラスの順番（スペース区切りで並べるだけ。順番に意味はない） | 0 |
 
 ## 定期復習
 
@@ -202,3 +205,5 @@
 | Diff（差分） | 前と後で変わったところ。Chromatic では緑色に光る |
 | GitHub Actions | プッシュや PR をきっかけに、GitHub が自動で作業してくれる仕組み（`.github/workflows/` に設定を書く） |
 | Secret | GitHub に安全に保存する秘密の値（トークンなど）。コードやチャットには書かない |
+| `mb-1` / Tailwind の数字 | margin-bottom（下の外側の余白）。Tailwind の数字は「1 = 4px」（`mb-2` は 8px、`p-6` は 24px） |
+| テンプレート文字列（`` ` `` と `${ }`） | バッククォート `` ` `` で囲んだ文字列。中に `${ }` を書くと、計算した結果を文字に差しこめる。例：`` `mb-2 ${isLarge ? "text-[22px]" : "text-[17px]"}` `` → `"mb-2 text-[17px]"` |
