@@ -190,5 +190,4 @@
 | JSX | JavaScriptの中に書く、HTMLそっくりの書き方。`class` ではなく `className` と書く |
 | `layout.js` / `page.js` | Next.jsで、すべてのページを包む外枠 / ページ本体。`app/page.js` がトップページになる |
 | `.map( )` | 配列の1つずつに同じことをして、新しい配列を作るメソッド。Reactでは、データの数だけ部品を並べるのに使う |
-| props | コンポーネントに渡す値。Figmaのコンポーネントプロパティ（バリアント・テキストなど）に当たる。`<FavoriteItem size="large" />` |
 | `export default` | ファイルの外でも使えるように公開する書き方。Figmaでライブラリに公開するようなもの |
