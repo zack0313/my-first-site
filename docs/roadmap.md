@@ -94,7 +94,7 @@
 
 ### 11〜12週目：ひとりで1本回す
 
-- [ ] 小さな修正を、Issue作成→ブランチ→修正→PR→マージまで、AIに聞きながら自分で進める
+- [x] 小さな修正を、Issue作成→ブランチ→修正→PR→マージまで、AIに聞きながら自分で進める → いつものMacに Node.js と next-practice を用意し、手元の `npm run storybook` で見つけたお知らせを Issue にして、`.stories.js` → `.stories.jsx` に直した（next-practice#6 → #7、`Closes #6` で Issue が自動で閉じた）
 - [ ] 段階3のふりかえり：Claudeのクイズとレビューで、説明と修正ができることを確認する
 
 ## 残り2割：仕事のコードで育つ部分
@@ -207,3 +207,9 @@
 | Secret | GitHub に安全に保存する秘密の値（トークンなど）。コードやチャットには書かない |
 | `mb-1` / Tailwind の数字 | margin-bottom（下の外側の余白）。Tailwind の数字は「1 = 4px」（`mb-2` は 8px、`p-6` は 24px） |
 | テンプレート文字列（`` ` `` と `${ }`） | バッククォート `` ` `` で囲んだ文字列。中に `${ }` を書くと、計算した結果を文字に差しこめる。例：`` `mb-2 ${isLarge ? "text-[22px]" : "text-[17px]"}` `` → `"mb-2 text-[17px]"` |
+| Issue / `Closes #番号` | 「これを直したい」というタスクのメモ / PR の説明文に書くと、マージしたときにその Issue が自動で閉じる |
+| ターミナル / `cd` | 文字でパソコンに命令する画面 / フォルダを移動するコマンド（`cd ../next-practice` は「1つ上に出て next-practice に入る」） |
+| `npm install` / `npm run dev` / `npm run storybook` | 道具をそろえる / サイトを手元で表示（localhost:3000）/ Storybook を手元で表示（localhost:6006） |
+| localhost（127.0.0.1） | 「このパソコン自身」を指す住所。自分だけが見られる |
+| Discard | コミットしていない変更を捨てて、最後にコミットした状態に戻すこと |
+| 拡張子 `.js` / `.jsx` | ファイル名の最後の部分。中に JSX があるなら `.jsx` にして、道具に知らせる |
