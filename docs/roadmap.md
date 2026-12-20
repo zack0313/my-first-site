@@ -89,8 +89,8 @@
 
 ### 9〜10週目：Tailwindで直す
 
-- [x] Tailwindのクラス（例：`p-6`、`rounded-xl`）を1か所自分で書き換えて、見た目の変化を確認する → Chromatic の練習で、GitHub上で `text-[22px]` を `text-[28px]` に書きかえ、Diff で変化を確認（next-practice#4）
-- [x] 「デザインの指摘を1つ受けて直す」想定で、Claudeが出したお題（色・余白・文言）をPRにする → お題「小見出しと説明文の間を4px→8pxに」。GitHub上でブランチを切って `mb-1` を `mb-2` に直し、PR→Chromatic で Accept→マージ（next-practice#5）
+- [x] Tailwindのクラス（例：`p-6`、`rounded-xl`）を1か所自分で書き換えて、見た目の変化を確認する → Chromatic の練習で、GitHub上で `text-[22px]` を `text-[28px]` に書きかえ、Diff で変化を確認（next-practice#4）（#32）
+- [x] 「デザインの指摘を1つ受けて直す」想定で、Claudeが出したお題（色・余白・文言）をPRにする → お題「小見出しと説明文の間を4px→8pxに」。GitHub上でブランチを切って `mb-1` を `mb-2` に直し、PR→Chromatic で Accept→マージ（next-practice#5）（#32）
 
 ### 11〜12週目：ひとりで1本回す
 
