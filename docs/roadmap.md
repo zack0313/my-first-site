@@ -94,7 +94,7 @@
 
 ### 11〜12週目：ひとりで1本回す
 
-- [x] 小さな修正を、Issue作成→ブランチ→修正→PR→マージまで、AIに聞きながら自分で進める → いつものMacに Node.js と next-practice を用意し、手元の `npm run storybook` で見つけたお知らせを Issue にして、`.stories.js` → `.stories.jsx` に直した（next-practice#6 → #7、`Closes #6` で Issue が自動で閉じた）
+- [x] 小さな修正を、Issue作成→ブランチ→修正→PR→マージまで、AIに聞きながら自分で進める → いつものMacに Node.js と next-practice を用意し、手元の `npm run storybook` で見つけたお知らせを Issue にして、`.stories.js` → `.stories.jsx` に直した（next-practice#6 → #7、`Closes #6` で Issue が自動で閉じた）（#33）
 - [ ] 段階3のふりかえり：Claudeのクイズとレビューで、説明と修正ができることを確認する
   - 1回目（12/20）：10問中5問正解。page.js の役割、比較の結果（true / false）、`.map( )` の数、Tailwind の `[ ]`、ベースラインをまちがえた
 
